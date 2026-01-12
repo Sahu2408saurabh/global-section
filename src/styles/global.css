@@ -1,0 +1,136 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #ffffff;
+}
+
+/* SECTION */
+.international-section {
+  padding: 90px 0;
+}
+
+/* TITLE */
+.section-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #0b4a6f;
+  margin-bottom: 60px;
+}
+
+/* MAP */
+.map-wrapper {
+  position: relative;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.world-map {
+  width: 100%;
+  opacity: 0.85;
+}
+
+/* STATS GRID */
+.stats-grid {
+  position: absolute;
+  inset: 0;
+}
+
+/* BLOBS */
+.blob {
+  width: 220px;
+  height: 210px;
+  padding: 25px;
+  border-radius: 60% 40% 55% 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: absolute;
+  animation: float 6s ease-in-out infinite;
+}
+
+.blob img {
+  width: 38px;
+  margin-bottom: 8px;
+}
+
+.blob h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.blob p {
+  font-size: 0.9rem;
+  margin: 4px 0 0;
+}
+
+/* COLORS */
+.yellow {
+  background: #ffb703;
+  color: #000;
+}
+
+.dark {
+  background: #020b2d;
+  color: #fff;
+}
+
+/* DESKTOP POSITIONS */
+@media (min-width: 993px) {
+  .blob:nth-child(1) { top: 35%; left: 5%; }
+  .blob:nth-child(2) { top: 18%; right: 25%; }
+  .blob:nth-child(3) { bottom: 18%; left: 40%; }
+  .blob:nth-child(4) { bottom: 30%; right: 5%; }
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+  100% { transform: translateY(0); }
+}
+
+@media (max-width: 992px) {
+  .desktop-map {
+    display: none;
+  }
+
+  .map-wrapper {
+    background-image: url("../assets/world-map.png");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+    border-radius: 24px;
+  }
+
+  .stats-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .blob {
+    position: relative;
+    width: 100%;
+    height: 190px;
+    padding: 20px;
+    border-radius: 60% 40% 55% 45%; /* 🔥 SAME AS DESKTOP */
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .blob img {
+    width: 34px;
+  }
+
+  .blob h3 {
+    font-size: 1.4rem;
+  }
+
+  .blob p {
+    font-size: 0.85rem;
+  }
+}
